@@ -9,6 +9,6 @@ body{
   width: 100%;
   min-height: 100vh;
 }
-h1, p{
+h1, p, li{
   font-family: "Manrope", sans-serif;
 }
